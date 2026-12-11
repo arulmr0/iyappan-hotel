@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Noto+Sans+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="mood.js" defer></script>
 <script src="language.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="visits.js" defer></script>
@@ -127,6 +128,12 @@
       <p class="eyebrow" data-ta="உணவுப் பட்டியல்">MENU</p>
       <h2 data-ta="தென்னிந்திய உணவு வகைகள்">South Indian favourites</h2>
       <p class="note" data-ta="இன்றைய உணவு வகைகளையும் விலைகளையும் உணவகத்தில் கேட்டுத் தெரிந்துகொள்ளுங்கள்.">Ask at the restaurant for current availability and prices.</p>
+      <div class="mood-filter" role="group" aria-label="Filter by mood">
+        <button type="button" data-mood-filter="all" aria-pressed="true" data-ta="அனைத்தும்">All</button>
+        <button type="button" data-mood-filter="quick" aria-pressed="false" data-ta="விரைவு கடி">Quick bite</button>
+        <button type="button" data-mood-filter="hungry" aria-pressed="false" data-ta="நல்ல பசி">Hungry</button>
+        <button type="button" data-mood-filter="light" aria-pressed="false" data-ta="இலகுவான காலை">Light morning</button>
+      </div>
       <div class="menu-grid">
         <article>
           <h3 data-ta="நொறுக்குத் தீனி">Snacks</h3>
